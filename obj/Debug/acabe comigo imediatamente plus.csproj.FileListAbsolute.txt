@@ -1,0 +1,22 @@
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\bin\Debug\acabe comigo imediatamente plus.exe.config
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\bin\Debug\acabe comigo imediatamente plus.exe
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\bin\Debug\acabe comigo imediatamente plus.pdb
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe comigo imediatamente plus.csproj.AssemblyReference.cache
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe_comigo_imediatamente_plus.SCG.resources
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe_comigo_imediatamente_plus.Properties.Resources.resources
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe comigo imediatamente plus.csproj.GenerateResource.cache
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe comigo imediatamente plus.csproj.CoreCompileInputs.cache
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe comigo imediatamente plus.exe
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe comigo imediatamente plus.pdb
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe comigo imediatamente plus.exe.config
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe_comigo_imediatamente_plus.TelaDeErro.resources
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe_comigo_imediatamente_plus.IDFuncionario.resources
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe_comigo_imediatamente_plus.ProdutoManual.resources
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\bin\Debug\QRCoder.dll
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe co.710046AE.Up2Date
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe_comigo_imediatamente_plus.Pagamento.resources
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\bin\Debug\Interop.WMPLib.dll
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\Interop.WMPLib.dll
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\thiag\OneDrive\Área de Trabalho\Csharp\acabe comigo imediatamente plus\obj\Debug\acabe comigo imediatamente plus.csproj.ResolveComReference.cache
